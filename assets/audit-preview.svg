@@ -1,0 +1,77 @@
+<svg width="1280" height="880" viewBox="0 0 1280 880" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Tool and Skill Manager audit preview</title>
+  <desc id="desc">A before and after terminal-style preview showing cleanup of model-visible tools and skills.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="880" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07111B"/>
+      <stop offset="1" stop-color="#111C2E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(640 140) rotate(90) scale(520 920)">
+      <stop stop-color="#0EA5A4" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#0EA5A4" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="20" stdDeviation="24" flood-color="#020617" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <rect x="16" y="16" width="1248" height="848" rx="34" fill="url(#bg)"/>
+  <rect x="16" y="16" width="1248" height="848" rx="34" fill="url(#glow)"/>
+
+  <text x="72" y="90" fill="#F8FAFC" font-size="34" font-weight="800" font-family="'Avenir Next', 'Segoe UI', sans-serif">What The Model Sees Before And After Cleanup</text>
+  <text x="72" y="128" fill="#94A3B8" font-size="21" font-weight="500" font-family="'Avenir Next', 'Segoe UI', sans-serif">The problem is often not the model. The problem is a crowded prompt surface.</text>
+
+  <g filter="url(#shadow)">
+    <rect x="60" y="174" width="544" height="634" rx="28" fill="#09111C" stroke="#263649"/>
+    <rect x="676" y="174" width="544" height="634" rx="28" fill="#09111C" stroke="#263649"/>
+  </g>
+
+  <circle cx="96" cy="212" r="7" fill="#F87171"/>
+  <circle cx="120" cy="212" r="7" fill="#FBBF24"/>
+  <circle cx="144" cy="212" r="7" fill="#34D399"/>
+  <text x="170" y="218" fill="#E2E8F0" font-size="22" font-weight="800" font-family="'Avenir Next', 'Segoe UI', sans-serif">Before cleanup</text>
+  <rect x="428" y="194" width="146" height="34" rx="17" fill="#3F1A1F"/>
+  <text x="501" y="216" fill="#FCA5A5" font-size="16" font-weight="800" text-anchor="middle" font-family="'Avenir Next', 'Segoe UI', sans-serif">crowded prompt</text>
+
+  <circle cx="712" cy="212" r="7" fill="#F87171"/>
+  <circle cx="736" cy="212" r="7" fill="#FBBF24"/>
+  <circle cx="760" cy="212" r="7" fill="#34D399"/>
+  <text x="786" y="218" fill="#E2E8F0" font-size="22" font-weight="800" font-family="'Avenir Next', 'Segoe UI', sans-serif">After cleanup</text>
+  <rect x="1072" y="194" width="118" height="34" rx="17" fill="#0E312C"/>
+  <text x="1131" y="216" fill="#99F6E4" font-size="16" font-weight="800" text-anchor="middle" font-family="'Avenir Next', 'Segoe UI', sans-serif">cleaner routing</text>
+
+  <text x="92" y="274" fill="#F8FAFC" font-size="16" font-weight="700" font-family="'SFMono-Regular', Consolas, monospace">/tools detail</text>
+  <text x="92" y="308" fill="#93C5FD" font-size="15" font-weight="600" font-family="'SFMono-Regular', Consolas, monospace">Latest real snapshot: 2026-03-27 | openai/gpt-5.4</text>
+  <text x="92" y="338" fill="#E2E8F0" font-size="15" font-weight="600" font-family="'SFMono-Regular', Consolas, monospace">Model-visible tools in that run: 18</text>
+  <text x="92" y="382" fill="#F8FAFC" font-size="15" font-weight="700" font-family="'SFMono-Regular', Consolas, monospace">1. browser - navigate and inspect websites</text>
+  <text x="92" y="410" fill="#F8FAFC" font-size="15" font-weight="700" font-family="'SFMono-Regular', Consolas, monospace">2. feishu_sheet - manage spreadsheet data</text>
+  <text x="92" y="438" fill="#F8FAFC" font-size="15" font-weight="700" font-family="'SFMono-Regular', Consolas, monospace">3. imagegen - generate raster images</text>
+  <text x="92" y="466" fill="#F8FAFC" font-size="15" font-weight="700" font-family="'SFMono-Regular', Consolas, monospace">4. docs - search local skill docs</text>
+  <text x="92" y="494" fill="#F8FAFC" font-size="15" font-weight="700" font-family="'SFMono-Regular', Consolas, monospace">5. summarize - summarize long passages</text>
+  <text x="92" y="522" fill="#94A3B8" font-size="15" font-weight="600" font-family="'SFMono-Regular', Consolas, monospace">...</text>
+  <text x="92" y="566" fill="#FCA5A5" font-size="15" font-weight="700" font-family="'SFMono-Regular', Consolas, monospace">Problem: too many overlapping options compete for routing</text>
+
+  <rect x="92" y="610" width="480" height="158" rx="18" fill="#0D1826" stroke="#213246"/>
+  <text x="116" y="646" fill="#F8FAFC" font-size="15" font-weight="700" font-family="'SFMono-Regular', Consolas, monospace">Symptoms you usually notice:</text>
+  <text x="116" y="682" fill="#FCA5A5" font-size="15" font-weight="600" font-family="'SFMono-Regular', Consolas, monospace">- wrong tool call</text>
+  <text x="116" y="712" fill="#FCA5A5" font-size="15" font-weight="600" font-family="'SFMono-Regular', Consolas, monospace">- missed skill trigger</text>
+  <text x="116" y="742" fill="#FCA5A5" font-size="15" font-weight="600" font-family="'SFMono-Regular', Consolas, monospace">- unstable or hesitant behavior</text>
+
+  <text x="708" y="274" fill="#F8FAFC" font-size="16" font-weight="700" font-family="'SFMono-Regular', Consolas, monospace">/tools off 3 5 9</text>
+  <text x="708" y="304" fill="#FBBF24" font-size="16" font-weight="700" font-family="'SFMono-Regular', Consolas, monospace">/skills off "Agent Browser" summarize</text>
+  <text x="708" y="344" fill="#99F6E4" font-size="15" font-weight="700" font-family="'SFMono-Regular', Consolas, monospace">Snapshot refreshed automatically</text>
+  <text x="708" y="380" fill="#E2E8F0" font-size="15" font-weight="600" font-family="'SFMono-Regular', Consolas, monospace">Model-visible tools in next run: 8</text>
+  <text x="708" y="410" fill="#E2E8F0" font-size="15" font-weight="600" font-family="'SFMono-Regular', Consolas, monospace">Model-visible skills in next run: 4</text>
+
+  <text x="708" y="454" fill="#F8FAFC" font-size="15" font-weight="700" font-family="'SFMono-Regular', Consolas, monospace">Visible tools:</text>
+  <text x="708" y="484" fill="#E2E8F0" font-size="15" font-weight="600" font-family="'SFMono-Regular', Consolas, monospace">1. browser - navigate and inspect websites</text>
+  <text x="708" y="512" fill="#E2E8F0" font-size="15" font-weight="600" font-family="'SFMono-Regular', Consolas, monospace">2. docs - search local skill docs</text>
+  <text x="708" y="540" fill="#E2E8F0" font-size="15" font-weight="600" font-family="'SFMono-Regular', Consolas, monospace">3. search - pull fresh web information</text>
+  <text x="708" y="568" fill="#E2E8F0" font-size="15" font-weight="600" font-family="'SFMono-Regular', Consolas, monospace">4. apply_patch - edit files cleanly</text>
+
+  <rect x="708" y="608" width="480" height="160" rx="18" fill="#0D1826" stroke="#213246"/>
+  <text x="732" y="644" fill="#F8FAFC" font-size="15" font-weight="700" font-family="'SFMono-Regular', Consolas, monospace">What improved:</text>
+  <text x="732" y="680" fill="#99F6E4" font-size="15" font-weight="600" font-family="'SFMono-Regular', Consolas, monospace">- fewer irrelevant candidates</text>
+  <text x="732" y="710" fill="#99F6E4" font-size="15" font-weight="600" font-family="'SFMono-Regular', Consolas, monospace">- cleaner skill routing</text>
+  <text x="732" y="740" fill="#99F6E4" font-size="15" font-weight="600" font-family="'SFMono-Regular', Consolas, monospace">- easier debugging of model behavior</text>
+</svg>

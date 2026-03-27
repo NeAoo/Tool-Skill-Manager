@@ -6,9 +6,18 @@
   "files": [
     "index.js",
     "openclaw.plugin.json",
+    "assets",
     "README.md",
     "LICENSE"
   ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NeAoo/Tool-Skill-Manager.git"
+  },
+  "homepage": "https://github.com/NeAoo/Tool-Skill-Manager#readme",
+  "bugs": {
+    "url": "https://github.com/NeAoo/Tool-Skill-Manager/issues"
+  },
   "openclaw": {
     "extensions": [
       "./index.js"
