@@ -63,13 +63,17 @@ What looks like model weakness is often prompt pollution:
 
 ## Quick Start
 
-Install from a local folder:
+Run these commands in a terminal on the machine where OpenClaw is installed and running. Do not run them inside chat.
 
 ```bash
-openclaw plugins install ./tool-skill-manager
+git clone https://github.com/NeAoo/Tool-Skill-Manager.git
+cd Tool-Skill-Manager
+openclaw plugins install .
+openclaw plugins enable tool-skill-manager
+openclaw gateway restart
 ```
 
-Then send one normal message so the plugin can capture a real run, and use:
+Then use it from chat:
 
 ```text
 /tools
@@ -78,7 +82,7 @@ Then send one normal message so the plugin can capture a real run, and use:
 /skills off "Agent Browser" summarize
 ```
 
-If there is no real snapshot yet, `/tools` or `/skills` will auto-generate a minimal bootstrap snapshot using the configured default model. The next real run replaces it.
+If there is no real snapshot yet, `/tools` or `/skills` will auto-generate a minimal bootstrap snapshot using the configured default model. The next real run replaces it. After `/tools off/on` or `/skills off/on`, the plugin refreshes the snapshot automatically in the background.
 
 ## What You Get
 
@@ -221,7 +225,7 @@ Default files:
 
 ### 你可以怎么用
 
-先发一条普通消息，让插件抓到一次真实运行，然后执行：
+安装并启用插件后，直接执行：
 
 ```text
 /tools
@@ -242,11 +246,11 @@ Default files:
 
 ### 一个非常实用的清理流程
 
-1. 先正常发一条消息，生成一次真实快照。
+1. 先跑 `/tools` 或 `/skills`；如果还没有真实快照，插件会自动生成一个最小 bootstrap 快照。
 2. 跑 `/tools detail`，看模型当前到底背了多少工具。
 3. 跑 `/skills detail`，看模型当前到底背了多少技能。
 4. 关掉那些只装过一次、长期不用、含义重复、明显会干扰路由的项目。
-5. 再发一条普通消息，重新看 `/tools` 和 `/skills`。
+5. 直接再跑 `/tools` 和 `/skills`，查看自动刷新的最新结果。
 6. 对比前后列表，确认上下文真的变干净了。
 
 ### 为什么它比直接看配置更有用
@@ -361,11 +365,11 @@ When you find stale or noisy entries, clean them directly from chat:
 
 ### A Practical Cleanup Loop
 
-1. Send a normal message to generate a real snapshot.
+1. Run `/tools` or `/skills`; if no real snapshot exists yet, the plugin will generate a minimal bootstrap snapshot automatically.
 2. Run `/tools detail` and inspect the current visible tools.
 3. Run `/skills detail` and inspect the current visible skills.
 4. Disable old, redundant, or confusing entries.
-5. Run another normal message and inspect the lists again.
+5. Run `/tools` and `/skills` again and inspect the automatically refreshed lists.
 6. Confirm the prompt surface is cleaner than before.
 
 ### Snapshot Behavior
@@ -382,20 +386,18 @@ By default it writes:
 - `LATEST.md`
 - `catalog.json`
 
-If no real snapshot exists yet, `/tools` or `/skills` will auto-generate a minimal bootstrap snapshot using the configured default model. That bootstrap snapshot is clearly labeled and replaced by the next real captured run.
+If no real snapshot exists yet, `/tools` or `/skills` will auto-generate a minimal bootstrap snapshot using the configured default model. That bootstrap snapshot is clearly labeled and replaced by the next real captured run. After `/tools off/on` or `/skills off/on`, the plugin refreshes the snapshot automatically in the background.
 
 ### Install
 
-After publishing:
+Run these commands in a terminal on the machine where OpenClaw is installed and running. Do not run them inside chat.
 
 ```bash
-openclaw plugins install openclaw-tool-skill-manager
-```
-
-From a local folder:
-
-```bash
-openclaw plugins install ./tool-skill-manager
+git clone https://github.com/NeAoo/Tool-Skill-Manager.git
+cd Tool-Skill-Manager
+openclaw plugins install .
+openclaw plugins enable tool-skill-manager
+openclaw gateway restart
 ```
 
 ## License
