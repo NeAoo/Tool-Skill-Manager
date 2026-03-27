@@ -38,20 +38,26 @@
   <text x="86" y="214" fill="#E2E8F0" font-size="68" font-weight="800" font-family="'Avenir Next', 'Segoe UI', sans-serif">Tool &amp; Skill</text>
   <text x="86" y="292" fill="#F8FAFC" font-size="76" font-weight="800" font-family="'Avenir Next', 'Segoe UI', sans-serif">Manager</text>
 
-  <text x="88" y="356" fill="#C7D2FE" font-size="24" font-weight="600" font-family="'Avenir Next', 'Segoe UI', sans-serif">Inspect the exact tools and skills the model can really see.</text>
-  <text x="88" y="394" fill="#94A3B8" font-size="24" font-weight="500" font-family="'Avenir Next', 'Segoe UI', sans-serif">Clean context. Better routing. Fewer wrong calls.</text>
+  <text fill="#C7D2FE" font-size="22" font-weight="650" font-family="'Avenir Next', 'Segoe UI', sans-serif">
+    <tspan x="88" y="352">Inspect the exact tools and skills</tspan>
+    <tspan x="88" y="384">the model can really see.</tspan>
+  </text>
+  <text fill="#94A3B8" font-size="20" font-weight="500" font-family="'Avenir Next', 'Segoe UI', sans-serif">
+    <tspan x="88" y="430">Clean context. Better routing.</tspan>
+    <tspan x="88" y="460">Fewer wrong calls.</tspan>
+  </text>
 
-  <rect x="88" y="452" width="230" height="50" rx="16" fill="#0F172A" stroke="#1E3A5F"/>
-  <text x="203" y="483" fill="#E2E8F0" font-size="18" font-weight="700" text-anchor="middle" font-family="'Avenir Next', 'Segoe UI', sans-serif">Real model-visible snapshot</text>
+  <rect x="88" y="500" width="248" height="48" rx="16" fill="#0F172A" stroke="#1E3A5F"/>
+  <text x="212" y="530" fill="#E2E8F0" font-size="16" font-weight="700" text-anchor="middle" font-family="'Avenir Next', 'Segoe UI', sans-serif">Real model-visible snapshot</text>
 
-  <rect x="334" y="452" width="184" height="50" rx="16" fill="#0F172A" stroke="#1E3A5F"/>
-  <text x="426" y="483" fill="#E2E8F0" font-size="18" font-weight="700" text-anchor="middle" font-family="'Avenir Next', 'Segoe UI', sans-serif">Chat-native cleanup</text>
+  <rect x="352" y="500" width="214" height="48" rx="16" fill="#0F172A" stroke="#1E3A5F"/>
+  <text x="459" y="530" fill="#E2E8F0" font-size="16" font-weight="700" text-anchor="middle" font-family="'Avenir Next', 'Segoe UI', sans-serif">Chat-native cleanup</text>
 
-  <rect x="88" y="520" width="160" height="50" rx="16" fill="#0F172A" stroke="#1E3A5F"/>
-  <text x="168" y="551" fill="#E2E8F0" font-size="18" font-weight="700" text-anchor="middle" font-family="'Avenir Next', 'Segoe UI', sans-serif">Tools + Skills</text>
+  <rect x="88" y="566" width="176" height="48" rx="16" fill="#0F172A" stroke="#1E3A5F"/>
+  <text x="176" y="596" fill="#E2E8F0" font-size="16" font-weight="700" text-anchor="middle" font-family="'Avenir Next', 'Segoe UI', sans-serif">Tools + Skills</text>
 
-  <rect x="264" y="520" width="254" height="50" rx="16" fill="#0F172A" stroke="#1E3A5F"/>
-  <text x="391" y="551" fill="#E2E8F0" font-size="18" font-weight="700" text-anchor="middle" font-family="'Avenir Next', 'Segoe UI', sans-serif">Designed for context hygiene</text>
+  <rect x="280" y="566" width="286" height="48" rx="16" fill="#0F172A" stroke="#1E3A5F"/>
+  <text x="423" y="596" fill="#E2E8F0" font-size="16" font-weight="700" text-anchor="middle" font-family="'Avenir Next', 'Segoe UI', sans-serif">Designed for context hygiene</text>
 
   <g filter="url(#shadow)">
     <rect x="704" y="104" width="472" height="500" rx="28" fill="#09111C" fill-opacity="0.88" stroke="url(#cardBorder)"/>
@@ -76,7 +82,10 @@
     <rect x="736" y="424" width="408" height="144" rx="22" fill="#0D1826" stroke="#1F3348"/>
     <text x="768" y="462" fill="#F8FAFC" font-size="21" font-weight="800" font-family="'Avenir Next', 'Segoe UI', sans-serif">Chat cleanup</text>
     <text x="768" y="504" fill="#2DD4BF" font-size="22" font-weight="700" font-family="'SFMono-Regular', Consolas, monospace">/tools off 3 5</text>
-    <text x="768" y="536" fill="#FBBF24" font-size="22" font-weight="700" font-family="'SFMono-Regular', Consolas, monospace">/skills off "Agent Browser"</text>
-    <text x="768" y="568" fill="#94A3B8" font-size="18" font-weight="500" font-family="'Avenir Next', 'Segoe UI', sans-serif">Audit what the model saw. Remove what it no longer needs.</text>
+    <text x="768" y="536" fill="#FBBF24" font-size="20" font-weight="700" font-family="'SFMono-Regular', Consolas, monospace">/skills off "Agent Browser"</text>
+    <text fill="#94A3B8" font-size="16" font-weight="500" font-family="'Avenir Next', 'Segoe UI', sans-serif">
+      <tspan x="768" y="566">Audit what the model saw.</tspan>
+      <tspan x="768" y="590">Remove what it no longer needs.</tspan>
+    </text>
   </g>
 </svg>
