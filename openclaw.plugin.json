@@ -1,0 +1,21 @@
+{
+  "id": "tool-skill-manager",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "outputDir": {
+        "type": "string"
+      },
+      "latestJsonFile": {
+        "type": "string"
+      },
+      "latestMarkdownFile": {
+        "type": "string"
+      },
+      "catalogFile": {
+        "type": "string"
+      }
+    }
+  }
+}

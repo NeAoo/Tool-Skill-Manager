@@ -1,0 +1,17 @@
+{
+  "name": "openclaw-tool-skill-manager",
+  "version": "0.1.0",
+  "description": "Inspect real model-visible tools and skills, then enable or disable them from chat",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "openclaw.plugin.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ]
+  }
+}
